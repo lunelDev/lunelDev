@@ -76,9 +76,9 @@ AI 도구를 단순 코드 생성기가 아니라 작업 흐름을 정리하고 
       <strong>📝 Latest Blog Posts</strong>
       <ul>
         <!-- BLOG-POST-LIST:START -->
+<li><a href="https://j2su0218.tistory.com/1753">MCP 도구가 실패했을 때, 한 번 더 실행해도 될까?</a></li>
 <li><a href="https://j2su0218.tistory.com/1752">Chrome DevTools MCP와 CLI, 언제 뭘 쓰면 될까?</a></li>
-<li><a href="https://j2su0218.tistory.com/1751">AI 공부할 때 다시 볼 무료 자료 9개</a></li>
-<li><a href="https://j2su0218.tistory.com/1750">2027 굿노트 다이어리 PDF｜루넬 하이퍼링크 플래너 5종</a></li><!-- BLOG-POST-LIST:END -->
+<li><a href="https://j2su0218.tistory.com/1751">AI 공부할 때 다시 볼 무료 자료 9개</a></li><!-- BLOG-POST-LIST:END -->
       </ul>
       <div align="right"><a href="https://j2su0218.tistory.com">더 보기 → Blog ↗</a></div>
     </td>
