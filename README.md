@@ -76,9 +76,9 @@ AI 도구를 단순 코드 생성기가 아니라 작업 흐름을 정리하고 
       <strong>📝 Latest Blog Posts</strong>
       <ul>
         <!-- BLOG-POST-LIST:START -->
+<li><a href="https://j2su0218.tistory.com/1760">로컬에서는 보이는데 자동화에선 3D 화면이 비어 있다면? WebGL 확인법</a></li>
 <li><a href="https://j2su0218.tistory.com/1759">클로드가 쓴 글, 문단 하나만 고치려면? Edit with Claude 사용법</a></li>
-<li><a href="https://j2su0218.tistory.com/1758">AI로 만든 프로젝트, 포트폴리오에 내 기여를 어떻게 적을까?</a></li>
-<li><a href="https://j2su0218.tistory.com/1757">아침에 일기를 쓰는 이유, 그리고 뭘 쓰면 좋을까?</a></li><!-- BLOG-POST-LIST:END -->
+<li><a href="https://j2su0218.tistory.com/1758">AI로 만든 프로젝트, 포트폴리오에 내 기여를 어떻게 적을까?</a></li><!-- BLOG-POST-LIST:END -->
       </ul>
       <div align="right"><a href="https://j2su0218.tistory.com">더 보기 → Blog ↗</a></div>
     </td>
