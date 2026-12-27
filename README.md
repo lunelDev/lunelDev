@@ -76,9 +76,9 @@ AI 도구를 단순 코드 생성기가 아니라 작업 흐름을 정리하고 
       <strong>📝 Latest Blog Posts</strong>
       <ul>
         <!-- BLOG-POST-LIST:START -->
+<li><a href="https://j2su0218.tistory.com/1764">AI Agent 스킬을 설치하기 전에 확인할 것: GitLab Skill Analyzer</a></li>
 <li><a href="https://j2su0218.tistory.com/1763">DevSecOps 입문: .gitignore만으로 API 키 노출을 막을 수 있을까?</a></li>
-<li><a href="https://j2su0218.tistory.com/1762">DevOps 입문: GitHub Actions로 React 빌드 자동 검사하기</a></li>
-<li><a href="https://j2su0218.tistory.com/1761">사파리에서 표 제목이 안 읽힐 때: caption과 VoiceOver 확인하기</a></li><!-- BLOG-POST-LIST:END -->
+<li><a href="https://j2su0218.tistory.com/1762">DevOps 입문: GitHub Actions로 React 빌드 자동 검사하기</a></li><!-- BLOG-POST-LIST:END -->
       </ul>
       <div align="right"><a href="https://j2su0218.tistory.com">더 보기 → Blog ↗</a></div>
     </td>
