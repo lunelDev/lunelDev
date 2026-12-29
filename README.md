@@ -76,9 +76,9 @@ AI 도구를 단순 코드 생성기가 아니라 작업 흐름을 정리하고 
       <strong>📝 Latest Blog Posts</strong>
       <ul>
         <!-- BLOG-POST-LIST:START -->
-<li><a href="https://j2su0218.tistory.com/1764">AI Agent 스킬을 설치하기 전에 확인할 것: GitLab Skill Analyzer</a></li>
-<li><a href="https://j2su0218.tistory.com/1763">DevSecOps 입문: .gitignore만으로 API 키 노출을 막을 수 있을까?</a></li>
-<li><a href="https://j2su0218.tistory.com/1762">DevOps 입문: GitHub Actions로 React 빌드 자동 검사하기</a></li><!-- BLOG-POST-LIST:END -->
+<li><a href="https://j2su0218.tistory.com/1766">MCP Events로 AI 에이전트가 변경 사항을 알 수 있는 방법</a></li>
+<li><a href="https://j2su0218.tistory.com/1765">AI가 코드 수정을 완료했다고 할 때, 무엇을 검증할까? Harbor 평가</a></li>
+<li><a href="https://j2su0218.tistory.com/1764">AI Agent 스킬을 설치하기 전에 확인할 것: GitLab Skill Analyzer</a></li><!-- BLOG-POST-LIST:END -->
       </ul>
       <div align="right"><a href="https://j2su0218.tistory.com">더 보기 → Blog ↗</a></div>
     </td>
