@@ -76,9 +76,9 @@ AI 도구를 단순 코드 생성기가 아니라 작업 흐름을 정리하고 
       <strong>📝 Latest Blog Posts</strong>
       <ul>
         <!-- BLOG-POST-LIST:START -->
+<li><a href="https://j2su0218.tistory.com/1770">AI 코드 리뷰에서 수정된 파일만 보면 놓치는 것: GitLab Standard Review</a></li>
 <li><a href="https://j2su0218.tistory.com/1769">JWT를 디코딩했다고 인증에 성공한 것은 아니다: 서명 검증과 JWT Discovery</a></li>
-<li><a href="https://j2su0218.tistory.com/1768">로그 조회에 관리자 권한이 필요할까? Cloudflare 최소 권한 설계</a></li>
-<li><a href="https://j2su0218.tistory.com/1767">SSH&middot;CLI에서 다른 기기로 로그인하는 원리: OAuth Device Flow</a></li><!-- BLOG-POST-LIST:END -->
+<li><a href="https://j2su0218.tistory.com/1768">로그 조회에 관리자 권한이 필요할까? Cloudflare 최소 권한 설계</a></li><!-- BLOG-POST-LIST:END -->
       </ul>
       <div align="right"><a href="https://j2su0218.tistory.com">더 보기 → Blog ↗</a></div>
     </td>
